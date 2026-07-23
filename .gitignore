@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# playwright + screenshots
+.playwright-mcp/
+*.jpeg
+studio/.playwright-mcp/
+
+# Copied / reference material — never publish
+re/
+docs/social.md
+1.png
+2.png
+3.png
+4.png
+5.png
+Odyssey.jpg
+Creación_de_Adán.jpg
+
+# internal RE notes (contain studied original code) + old screenshots
+ARCHITECTURE.md
+docs/
+
+# agent tooling notes (not app content)
+studio/AGENTS.md
+studio/CLAUDE.md
