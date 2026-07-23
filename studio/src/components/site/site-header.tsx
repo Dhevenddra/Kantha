@@ -58,7 +58,7 @@ export function SiteHeader() {
             );
           })}
           <a
-            href="https://github.com"
+            href="https://github.com/Dhevenddra/Kantha"
             target="_blank"
             rel="noreferrer"
             className={cn(buttonVariants({ variant: "ghost", size: "icon-sm" }), "ml-1")}

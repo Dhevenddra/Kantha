@@ -31,7 +31,7 @@ export function SiteFooter() {
         <div className="flex flex-col gap-2 text-sm">
           <span className="mb-1 font-medium">Project</span>
           <a
-            href="https://github.com"
+            href="https://github.com/Dhevenddra/Kantha"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1.5 text-muted-foreground transition-colors hover:text-foreground"
